@@ -18,6 +18,7 @@ This repo contains 2 scripts:
 ## Requirments 
 - [WitchyBND](https://github.com/ividyon/WitchyBND)
 - Python 3.12
+- [beautifulsoup4](https://pypi.org/project/beautifulsoup4/)
 - [Smithbox](https://github.com/vawser/Smithbox)
 
 ## Mod Page on NexusMods
